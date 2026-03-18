@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Large model / binary artifacts
+*.pth
+*.pt
+*.mat
+*.h264
+*.zip
+*.hog
+*.pkl
+*.tar.gz
+*.log
+*.csv
+*.json
+*.xlsx
+*.npy
+*.bmp
+
+# Video outputs and recordings
+*.mp4
+*.avi
+*.mov
+
+# Temporary Office files
+~$*
+
+# Nested repo backups
+**/.git.bak/
+
+# Local data / generated artifacts
+test_data/
+paper_figure/
+progress/
+required_certificate/

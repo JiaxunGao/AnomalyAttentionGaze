@@ -1,0 +1,13 @@
+Input:/data/OKN_Video1.mp4
+Input full path:/data/OKN_Video1.mp4
+Camera parameters:1312.5,1312.5,960,540
+Output HOG:OKN_Video1.hog
+Output video:OKN_Video1.avi
+Output aligned directory:OKN_Video1_aligned
+Output csv:OKN_Video1.csv
+Gaze: 1
+AUs: 1
+Landmarks 2D: 1
+Landmarks 3D: 1
+Pose: 1
+Shape parameters: 1
